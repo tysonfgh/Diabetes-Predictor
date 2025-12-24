@@ -1,0 +1,13 @@
+1.Decision Tree Classifier
+Mean and Standard deviation of roc_auc= 0.9456158718739699   0.007752535766353414
+Mean and Standard deviation of recall= 0.934161801501251   0.021303611643494903
+
+2.Gradient Boosting Classifier
+Mean and Standard deviation of roc_auc= 0.9249674469189231   0.019001980870069737
+Mean and Standard deviation of recall= 0.7311926605504587   0.03648875491480715
+
+3.Hist Gradient Boosting Classifier
+Mean and Standard deviation of roc_auc= 0.9763527727254846   0.008383770199065343
+Mean and Standard deviation of recall= 0.9305254378648874   0.0331353493828045
+
+So finally we choose Model Hist Gradient Boosting classifier as our final model

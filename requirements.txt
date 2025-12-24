@@ -1,0 +1,18 @@
+# Data Manipulation
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+
+# Model Persistence
+joblib
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebook Environment
+ipykernel
+notebook
+
